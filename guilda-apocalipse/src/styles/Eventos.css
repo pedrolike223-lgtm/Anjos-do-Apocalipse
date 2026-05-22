@@ -1,0 +1,364 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+SC:wght@400;500;600;700&family=Cinzel:wght@400;500;600;700&display=swap');
+
+.eventos-page{
+  min-height:100vh;
+
+  position:relative;
+
+  overflow:hidden;
+
+  background-image:
+    url("../assets/hero.jpg");
+
+  background-size:cover;
+
+  background-position:center top;
+
+  background-repeat:no-repeat;
+
+  background-attachment:fixed;
+
+  font-family:'Cinzel', serif;
+
+  padding-bottom:80px;
+}
+.eventos-overlay{
+  position:absolute;
+
+  inset:0;
+
+  background:
+    rgba(0,0,0,.82);
+
+  z-index:1;
+}
+.eventos-page *{
+  position:relative;
+
+  z-index:2;
+}
+
+.eventos-hero{
+
+  min-height:350px;
+  display:flex;
+
+  flex-direction:column;
+
+  align-items:center;
+
+  justify-content:center;
+
+  text-align:center;
+
+  padding-top:150px;
+
+  margin-bottom:60px;
+} 
+
+.eventos-hero h1{
+  font-family:'Cormorant SC', serif;
+
+  font-size:92px;
+
+  font-weight:700;
+
+  letter-spacing:2px;
+
+  line-height:1;
+
+  text-transform:uppercase;
+
+  margin-bottom:10px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #f7e7c5,
+      #e7c896 18%,
+      #cd9a5d 42%,
+      #9f6a3c 65%,
+      #57341d 100%
+    );
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+  color:#e7c896;
+
+  text-shadow:
+    0 0 12px rgba(255,210,120,.15),
+    0 0 28px rgba(212,160,55,.08);
+}
+
+.eventos-hero p{
+  color:#b88a34;
+
+  font-size:13px;
+
+  letter-spacing:6px;
+
+  text-transform:uppercase;
+}
+.eventos-tabs{
+  width:980px;
+
+  margin:35px auto 14px;
+
+  display:flex;
+}
+
+.eventos-tabs button{
+  flex:1;
+
+  height:54px;
+
+  background:
+    rgba(0,0,0,.84);
+
+  border:
+    1px solid rgba(214,166,60,.20);
+
+  color:#d6a63c;
+
+  font-family:'Cinzel', serif;
+
+  font-size:13px;
+
+  letter-spacing:1px;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+
+.eventos-tabs button:hover{
+  color:#f1cf85;
+
+  text-shadow:
+    0 0 12px rgba(255,180,70,.18);
+}
+
+.eventos-tabs .active{
+  background:
+    rgba(214,166,60,.10);
+
+  box-shadow:
+    inset 0 0 18px rgba(214,166,60,.05);
+}
+
+.eventos-list{
+  width:980px;
+
+  margin:0 auto;
+
+  display:flex;
+
+  flex-direction:column;
+
+  gap:14px;
+}
+
+.evento-card{
+  display:flex;
+
+  align-items:center;
+
+  gap:18px;
+
+  background:
+    rgba(0,0,0,.80);
+
+  border:
+    1px solid rgba(214,166,60,.18);
+
+  padding:12px;
+
+  min-height:145px;
+
+  box-shadow:
+    0 0 14px rgba(0,0,0,.42);
+
+  transition:.3s;
+}
+
+.evento-card img{
+  width:250px;
+
+  height:145px;
+
+  object-fit:cover;
+
+  border:
+    1px solid rgba(214,166,60,.22);
+}
+
+.evento-info{
+  flex:1;
+}
+
+.evento-info h2{
+  color:#d6a63c;
+
+  font-family:'Cormorant SC', serif;
+
+  font-size:26px;
+
+  margin-bottom:8px;
+
+  line-height:1.1;
+}
+
+.evento-info p{
+  color:#d8d0c0;
+
+  font-size:12px;
+
+  line-height:1.7;
+
+  max-width:420px;
+}
+.evento-status{
+  display:block;
+
+  margin-bottom:10px;
+
+  font-size:13px;
+
+  font-weight:700;
+}
+
+.ativo{
+  color:#58db58;
+}
+
+.futuro{
+  color:#ffbf47;
+}
+
+.evento-btn{
+  width:145px;
+
+  height:46px;
+
+  background:transparent;
+
+  border:
+    1px solid #d6a63c;
+
+  color:#d6a63c;
+
+  font-size:11px;
+
+  letter-spacing:1px;
+
+  cursor:pointer;
+
+  transition:.3s;
+}
+
+.evento-btn:hover{
+  background:
+    rgba(214,166,60,.12);
+}
+
+/* HERO GLOW */
+
+.eventos-hero h1{
+  text-shadow:
+    0 0 12px rgba(214,166,60,.25),
+    0 0 28px rgba(214,166,60,.15),
+    0 0 42px rgba(214,166,60,.08);
+}
+
+/* CARDS CINEMÁTICOS */
+
+.evento-card{
+  display:flex;
+
+  align-items:center;
+
+  gap:28px;
+
+  background:
+    rgba(0,0,0,.82);
+
+  border:
+    1px solid rgba(214,166,60,.22);
+
+  padding:18px;
+
+  box-shadow:
+    0 0 18px rgba(0,0,0,.45);
+
+  transition:.3s;
+}
+
+/* BOTÃO PREMIUM */
+
+.evento-btn{
+  box-shadow:
+    0 0 12px rgba(214,166,60,.08);
+}
+
+.evento-btn:hover{
+  box-shadow:
+    0 0 24px rgba(214,166,60,.18);
+}
+/* ========================================
+   DARK CINEMATIC LIGHT
+======================================== */
+
+.eventos-overlay{
+  position:absolute;
+
+  inset:0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,.82),
+      rgba(0,0,0,.45),
+      rgba(0,0,0,.88)
+    );
+
+  pointer-events:none;
+} 
+
+/* GLOW ESCURO NO HERO */
+
+.eventos-hero{
+  position:relative;
+}
+
+.eventos-hero::before{
+  content:"";
+
+  position:absolute;
+
+  width:700px;
+
+  height:700px;
+
+  left:50%;
+
+  top:-240px;
+
+  transform:translateX(-50%);
+
+  background:
+    radial-gradient(
+      circle,
+      rgba(214,166,60,.10) 0%,
+      rgba(214,166,60,.04) 22%,
+      transparent 65%
+    );
+
+  filter:blur(35px);
+
+  pointer-events:none;
+
+  z-index:-1;
+}

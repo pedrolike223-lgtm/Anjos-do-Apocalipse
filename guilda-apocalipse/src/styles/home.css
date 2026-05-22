@@ -1,0 +1,591 @@
+/* =========================================
+   FUNDO E ESTRUTURA
+========================================= */
+
+.site{
+  width:100%;
+  min-height:100vh;
+  background-image:url("../assets/hero.jpg");
+  background-size:cover;
+  background-position:center top;
+  background-attachment:fixed;
+  position:relative;
+}
+
+.site::before{
+  content:"";
+  position:fixed;
+  inset:0;
+  background: linear-gradient(to bottom, rgba(0,0,0,.45), rgba(0,0,0,.65));
+  z-index:0;
+  pointer-events:none;
+}
+.site::after{
+  content:"";
+
+  position:fixed;
+  inset:0;
+
+  background:
+    radial-gradient(
+      circle at top center,
+      rgba(255,180,70,.035),
+      transparent 65%
+    );
+
+  pointer-events:none;
+
+  z-index:1;
+}
+
+/* =========================================
+   HERO
+========================================= */
+
+.hero{
+  height:350px;
+  margin-top:58px;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  position:relative;
+  z-index:2;
+}
+
+.hero-content{
+  text-align:center;
+  transform:translateY(-8px);
+}
+
+.hero-content h1{
+  font-family:'Cormorant SC', serif;
+  font-size:92px;
+  font-weight:700;
+  letter-spacing:2px;
+  line-height:1;
+  text-transform:uppercase;
+  margin-bottom:10px;
+  background: linear-gradient(to bottom, #f7e7c5, #e7c896 18%, #cd9a5d 42%, #9f6a3c 65%, #57341d 100%);
+ background-clip:text;
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  color: #e7c896; /* Fallback */
+   text-shadow:
+    0 0 12px rgba(255,210,120,.15),
+    0 0 28px rgba(212,160,55,.08);
+}
+
+.hero-content span{
+  color:#b88a34;
+  font-size:13px;
+  letter-spacing:6px;
+  text-transform:uppercase;
+}
+
+/* =========================================
+   GRID PRINCIPAL
+========================================= */
+
+.main-grid{
+
+  width:fit-content;
+
+  margin-left:auto;
+  margin-right:auto;
+
+  margin-top:-20px;
+
+  display:grid;
+
+  grid-template-columns:
+    260px
+    560px
+    260px;
+
+  gap:28px;
+
+  align-items:start;
+
+  position:relative;
+
+  left:-8px;
+
+  z-index:5;
+  margin:0 auto;
+  margin-top:-20px;
+
+  display:grid;
+  grid-template-columns: 260px 560px 260px;
+  gap:28px;
+
+  align-items:start;
+  position:relative;
+  z-index:5;
+}
+
+/* =========================================
+   ESTILO PADRONIZADO DOS PAINÉIS (CORREÇÃO)
+========================================= */
+
+/* Aplicamos isolation para que o z-index -1 da moldura não suma atrás do site */
+.about-panel, .recruit-panel, .news-panel, .status-panel, .events-panel {
+  position: relative;
+  isolation: isolate; 
+  padding: 26px;
+  background: rgba(0,0,0,.38);
+}
+
+/* Padronização das molduras: todas em -1 para ficarem atrás do texto */
+.about-panel::before, .recruit-panel::before, .news-panel::before, .status-panel::before, .events-panel::before {
+  content: "";
+  position: absolute;
+  top: -30px;
+  left: -20px;
+  right: -20px;
+  bottom: -30px;
+  background-image: url("../assets/moldura_medieval.png");
+  background-size: 100% 100%;
+  background-repeat: no-repeat;
+  z-index: -1; 
+}
+
+/* Padronização do efeito de brilho interno */
+.about-panel::after, .recruit-panel::after, .news-panel::after, .status-panel::after, .events-panel::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255,180,70,.04), rgba(0,0,0,.58));
+  z-index: -1; /* Fica atrás do texto, mas na frente da moldura ou fundo */
+}
+
+/* Títulos e textos dos painéis */
+.about-panel h2, .recruit-panel h2, .news-panel h2, .status-panel h2, .events-panel h2 {
+  color:#c89132;
+  font-family:'Cormorant SC', serif;
+  font-size:18px;
+  margin-bottom:16px;
+}
+
+.about-panel p, .recruit-panel p, .news-panel p, .status-panel p, .events-panel p, .events-panel li {
+  color:#bfa98a;
+  font-size:13px;
+  line-height:1.8;
+}
+
+/* Ajustes específicos de Colunas */
+.left-column, .center-column, .right-column {
+  display: flex;
+  flex-direction: column;
+  gap: 65px;
+}
+
+/* =========================================
+   COMPONENTES ESPECÍFICOS
+========================================= */
+
+.recruit-btn{
+  width:170px;
+  height:42px;
+
+  margin:18px auto 0 auto;
+  display:block;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #2a1207 0%,
+      #120905 45%,
+      #080403 100%
+    );
+
+  border:1px solid #6d4216;
+
+  color:#d4a037;
+
+  font-family:'Cinzel', serif;
+
+  font-size:12px;
+  font-weight:600;
+
+  letter-spacing:1px;
+
+  text-transform:uppercase;
+
+  cursor:pointer;
+
+  position:relative;
+
+  overflow:hidden;
+
+  transition:
+    transform .25s ease,
+    box-shadow .25s ease,
+    border-color .25s ease;
+
+  box-shadow:
+    inset 0 1px 0 rgba(255,210,120,.10),
+    inset 0 -2px 8px rgba(0,0,0,.85),
+    0 0 10px rgba(0,0,0,.45);
+}
+.recruit-btn::before{
+  content:"";
+
+  position:absolute;
+
+  top:0;
+  left:0;
+  right:0;
+
+  height:1px;
+
+  background:
+    linear-gradient(
+      to right,
+      transparent,
+      rgba(255,210,120,.55),
+      transparent
+    );
+}
+.recruit-btn:hover{
+  border-color:#b67a2a;
+
+  color:#f0c56a;
+
+  transform:translateY(-1px);
+
+  box-shadow:
+    inset 0 1px 0 rgba(255,220,140,.18),
+    inset 0 -2px 10px rgba(0,0,0,.9),
+    0 0 12px rgba(212,160,55,.22);
+}
+.recruit-btn:active{
+  transform:translateY(1px);
+}
+
+.news-panel { padding-top: 70px; }
+
+.news-content {
+  transform: translateY(-20px);
+}
+
+.news-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 110px;
+  border-bottom: 1px solid rgba(120,70,20,.25);
+}
+
+.news-item img {
+  width: 92px;
+  height: 62px;
+  object-fit: cover;
+  border: 1px solid #6c4821;
+}
+
+/* =========================================
+   PAINEL NOTÍCIAS - VERSÃO FINAL VIP
+========================================= */
+
+.news-panel {
+  position: relative;
+  isolation: isolate;
+  overflow: visible;
+}
+
+.news-content {
+  position: relative;
+
+  top: 11px;
+  left: 5px;
+}
+
+
+.news-panel::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+
+  background-image: url("../assets/moldura_medieval.png");
+
+  filter:
+  drop-shadow(0 0 12px rgba(212,160,55,.10))
+  drop-shadow(0 0 30px rgba(212,160,55,.04));
+
+  /* AQUI ESTÁ A CORREÇÃO REAL */
+  background-size: 108% 117%;
+
+  background-position: center;
+  background-repeat: no-repeat;
+
+  z-index: -1;
+  pointer-events: none;
+}
+/* Título Notícias */
+.news-panel h2 {
+  color: #c89132;
+  font-family: 'Cormorant SC', serif;
+  font-size: 28px;
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+  text-shadow: 0 2px 4px rgba(0,0,0,0.8);
+
+  transform: translateY(-20px);
+}
+
+.news-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid rgba(140, 95, 35, 0.2);
+}
+
+.news-item:last-child {
+  border-bottom: none; /* Remove a linha na última notícia */
+}
+
+.news-item img {
+  width: 130px;
+  height: 85px;
+  object-fit: cover;
+  border: 1px solid #6d4b17;
+  transition: transform 0.3s;
+}
+
+.news-item:hover img {
+  transform: scale(1.05); /* Efeito de zoom ao passar o mouse */
+  border-color: #d4a037;
+}
+
+.news-text {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+}
+
+.news-text h3 {
+  color: #d6b06a;
+  font-family: 'Cormorant SC', serif;
+  font-size: 25px;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+}
+
+.news-text p {
+  color: #bfa98a;
+  font-size: 13px;
+  line-height: 1.4;
+  /* Limita a 2 linhas de texto para não quebrar o design */
+ 
+  overflow: hidden;
+}
+/* =========================================
+   GALERIA
+========================================= */
+
+.gallery{
+  width:1180px;
+
+  margin:-10px auto 40px auto;
+
+  position:relative;
+  z-index:5;
+} 
+
+.gallery-panel{
+  width:100%;
+  position:relative;
+
+  padding:15px 70px 3%;
+
+  overflow:visible;
+
+  isolation:isolate;
+}
+.gallery-panel::before{
+  content:"";
+  position:absolute;
+
+  top:0;
+  left:0;
+
+  width:100%;
+  height:100%;
+
+  background-image:url("../assets/Galeria.png");
+
+  background-repeat:no-repeat;
+  background-position:center;
+
+  /*
+    AJUSTE PRINCIPAL
+  */
+
+  background-size:85% 210%;
+
+  z-index:-1;
+
+  pointer-events:none;
+}
+
+/* ESCURECIMENTO */
+
+.gallery-panel::after{
+  content:"";
+
+  position:absolute;
+  inset:0;
+
+  background:rgba(0,0,0,0.28);
+
+  z-index:0;
+
+  pointer-events:none;
+}
+.gallery-title{
+  text-align:center;
+
+  color:#d4a63d;
+
+  font-family:'Cormorant SC', serif;
+
+  font-size:18px;
+
+  letter-spacing:2px;
+
+  margin-bottom:14px;
+
+  position:relative;
+
+  /*
+    CONTROLE MANUAL
+  */
+
+  top:-17px;
+  left:-1px;
+
+    transform:scale(1);
+
+  z-index:5;
+}
+.gallery-title::before{
+  content:"";
+
+  position:absolute;
+
+  left:50%;
+  top:50%;
+
+  transform:translate(-50%, -50%);
+
+  width:190px;
+  height:42px;
+
+  background:linear-gradient(
+    to right,
+    rgba(0,0,0,0),
+    rgba(0,0,0,0.96) 20%,
+    rgba(0,0,0,0.96) 80%,
+    rgba(0,0,0,0)
+  );
+
+  z-index:-1;
+}
+
+.gallery-grid{
+  display:flex;
+
+  justify-content:center;
+  align-items:center;
+
+  gap:10px;
+
+  position:relative;
+
+  /*
+    CONTROLE MANUAL DO CONTEÚDO
+  */
+
+  top:-15px;
+  left:0px;
+
+  transform:scale(1);
+}
+
+.gallery-grid img{
+  width:170px;
+  height:90px;
+
+  object-fit:cover;
+
+  border:1px solid #6a4721;
+
+  display:block;
+
+  transition:
+    transform .3s,
+    border-color .3s;
+}
+
+.gallery-grid img:hover{
+  transform:scale(1.04);
+
+  border-color:#d4a037;
+
+  box-shadow:
+    0 0 12px rgba(212,160,55,.35),
+    0 0 25px rgba(212,160,55,.12);
+}
+.about-panel,
+.status-panel{
+  position:relative;
+
+  top:15px;
+}
+.about-panel,
+.recruit-panel,
+.news-panel,
+.status-panel,
+.events-panel,
+.gallery-panel{
+  transition:
+    box-shadow .35s ease,
+    transform .35s ease;
+}
+.about-panel:hover,
+.recruit-panel:hover,
+.news-panel:hover,
+.status-panel:hover,
+.events-panel:hover,
+.gallery-panel:hover{
+  box-shadow:
+    0 0 18px rgba(212,160,55,.12),
+    0 0 40px rgba(212,160,55,.06);
+
+  transform:translateY(-2px);
+}
+.news-panel::after,
+.about-panel::after,
+.recruit-panel::after,
+.status-panel::after,
+.events-panel::after,
+.gallery-panel::after{
+  content:"";
+
+  position:absolute;
+  inset:0;
+
+  background:
+    radial-gradient(
+      circle at center,
+      rgba(255,190,90,.05),
+      rgba(0,0,0,.45)
+    );
+
+  pointer-events:none;
+  
+  z-index:-1;
+}

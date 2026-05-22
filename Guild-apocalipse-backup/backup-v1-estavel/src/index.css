@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guilda - Painel de Notícias</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="site">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <img src="./assets/logo.png" alt="Logo">
+                </div>
+                <ul class="nav-menu">
+                    <li>Início</li>
+                    <li>Notícias</li>
+                    <li>Recrutamento</li>
+                    <li>Galeria</li>
+                </ul>
+                <button class="discord-btn">DISCORD</button>
+            </div>
+        </nav>
+
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Nome da Guilda</h1>
+                <span>Honra e Glória no Campo de Batalha</span>
+            </div>
+        </header>
+
+        <main class="main-grid">
+            
+            <aside class="left-column">
+                <section class="about-panel">
+                    <h2>SOBRE A GUILDA</h2>
+                    <p>Uma irmandade forjada no fogo, dedicada a conquistar os desafios mais épicos.</p>
+                </section>
+            </aside>
+
+            <section class="center-column">
+                <div class="news-panel">
+                    <h2>NOTÍCIAS</h2>
+                    
+                    <div class="news-item">
+                        <img src="./assets/news1.jpg" alt="Guerra">
+                        <div class="news-text">
+                            <h3>Guerra Épica em Kanos!</h3>
+                            <p>Anjos do Apocalipse conquista mais uma vitória incrível no campo de batalha!</p>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="./assets/news2.jpg" alt="Membros">
+                        <div class="news-text">
+                            <h3>Novos Membros</h3>
+                            <p>Sejam bem-vindos aos nossos novos guerreiros!</p>
+                        </div>
+                    </div>
+
+                    <div class="news-item">
+                        <img src="./assets/news3.jpg" alt="Evento">
+                        <div class="news-text">
+                            <h3>Evento Guilda</h3>
+                            <p>Participe do nosso evento especial de final de semana!</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <aside class="right-column">
+                <section class="status-panel">
+                    <h2>STATUS DO SERVIDOR</h2>
+                    <p>● Servidor Online</p>
+                </section>
+            </aside>
+
+        </main>
+
+        <footer class="footer">
+            <p>&copy; 2026 Nome da Sua Guilda. Todos os direitos reservados.</p>
+        </footer>
+    </div>
+
+</body>
+</html>

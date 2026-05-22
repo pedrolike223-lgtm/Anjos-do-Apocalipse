@@ -1,0 +1,674 @@
+.guild-page{
+  width:100%;
+  min-height:100vh;
+
+  background-image:url("../assets/hero.jpg");
+
+ background-size:cover;
+  background-position:center top;
+  background-attachment:fixed;
+  position:relative;
+}
+
+.guild-overlay{
+  position:absolute;
+
+  inset:0;
+
+  pointer-events:none;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,.82),
+      rgba(0,0,0,.45),
+      rgba(0,0,0,.88)
+    );
+}
+
+.guild-container{
+  width:fit-content;
+
+  margin-left:auto;
+  margin-right:auto;
+
+  display:grid;
+
+  grid-template-columns:
+    210px
+    700px;
+
+  gap:5px;
+
+  align-items:start;
+
+  position:relative;
+
+  z-index:10;
+}
+/* HERO */
+
+.guild-hero{
+  min-height:350px;
+
+  display:flex;
+  flex-direction:column;
+
+  justify-content:center;
+  align-items:center;
+
+  text-align:center;
+
+  padding-top:30px;
+
+  margin-bottom:-30px;
+
+  position:relative;
+  z-index:10;
+}
+
+.guild-hero h1{
+  font-family:'Cormorant SC', serif;
+
+  font-size:92px;
+
+  font-weight:700;
+
+  letter-spacing:2px;
+
+  line-height:1;
+
+  text-transform:uppercase;
+
+  margin-bottom:10px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #f7e7c5,
+      #e7c896 18%,
+      #cd9a5d 42%,
+      #9f6a3c 65%,
+      #57341d 100%
+    );
+
+  background-clip:text;
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+  color:#e7c896;
+
+  text-shadow:
+    0 0 12px rgba(255,210,120,.15),
+    0 0 28px rgba(212,160,55,.08);
+}
+
+.guild-hero p{
+  color:#b88a34;
+
+  font-size:13px;
+
+  letter-spacing:6px;
+
+  text-transform:uppercase;
+
+  font-weight:700;
+}
+/* SIDEBAR */
+
+.guild-sidebar{
+  width:210px;
+
+  height:290px;
+
+  position:relative;
+
+  background:none;
+
+  overflow:hidden;
+
+  /*
+  =========================================
+  CONTROLE LIVRE DA SIDEBAR
+  =========================================
+  */
+
+  /*
+    MOVE HORIZONTALMENTE
+  */
+  left:0px;
+
+  /*
+    MOVE VERTICALMENTE
+  */
+  top:3px;
+}
+
+.guild-sidebar::before{
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background-image:url("../assets/moldura_medieval.png");
+
+  background-repeat:no-repeat;
+
+  background-size:100% 100%;
+
+  pointer-events:none;
+}
+
+.guild-sidebar button{
+  width:140px;
+
+  height:39px;
+
+  position:relative;
+
+  background:transparent;
+
+  border:none;
+
+  color:#d6b06a;
+
+  font-family:'Cinzel', serif;
+
+  font-size:13px;
+
+  text-align:left;
+
+  cursor:pointer;
+
+  transition:.25s;
+
+  z-index:30;
+
+  /*
+  =========================================
+  CONTROLE LIVRE DOS TEXTOS
+  =========================================
+  */
+
+  /*
+    MOVE HORIZONTALMENTE
+  */
+  left: 25px;
+
+  /*
+    MOVE VERTICALMENTE
+  */
+  top:62px;
+
+  margin-bottom:3px;
+
+  padding-left:14px;
+}
+
+.guild-sidebar button:hover{
+  color:#e0b46d;
+
+  border:1px solid #8a5a22;
+
+  background:
+    rgba(180,120,40,.07);
+
+  box-shadow:
+    inset 0 0 12px rgba(255,190,90,.04);
+
+  transition:.18s ease;
+
+  transform:translateX(6px);
+
+  color:#f3c978;
+  
+}
+
+/* CONTENT */
+
+.guild-content{
+  display:flex;
+  flex-direction:column;
+
+  gap:55px;
+}
+
+/* =========================================
+   SOBRE
+========================================= */
+
+.about-section{
+  width:100%;
+
+  height:410px;
+
+  background-image:url("../assets/Sobrenos.png");
+
+  background-repeat:no-repeat;
+
+  /*
+    CONTROLE MANUAL DA IMAGEM
+    --------------------------------
+    Primeiro valor = horizontal
+    Segundo valor = vertical
+  */
+
+ background-position:
+  center
+  -143px;
+  /*
+    CONTROLE MANUAL DO TAMANHO
+  */
+
+  background-size:
+    700px
+    560px;
+
+  display:flex;
+
+  align-items:center;
+
+  overflow:hidden;
+
+  box-sizing:border-box;
+
+  position:relative;
+}
+
+/*
+=========================================
+CONTROLE MANUAL DO BLOCO DE TEXTO
+=========================================
+*/
+
+.about-text{
+  width:420px;
+
+  position:relative;
+
+  z-index:5;
+
+  /*
+    MOVE TEXTO HORIZONTALMENTE
+  */
+  left:30px;
+
+  /*
+    MOVE TEXTO VERTICALMENTE
+  */
+  top:-60px;
+}
+
+/*
+=========================================
+TÍTULO
+=========================================
+*/
+
+.about-text h2{
+  color:#d4a45c;
+
+  font-size:24px;
+
+  margin-bottom:18px;
+
+  font-family:'Cormorant SC', serif;
+}
+
+/*
+=========================================
+PARÁGRAFOS
+=========================================
+*/
+
+.about-text p{
+  color:#d1a665;
+
+  line-height:1.8;
+
+  margin-bottom:12px;
+
+  font-size:11px;
+}
+/* =========================================
+   PILARES
+========================================= */
+
+.pilares-section{
+
+  width:140%;
+
+  height:430px;
+
+  position:relative;
+
+  margin-top:-250px;
+
+  margin-left:-35%;
+
+  background-image:url("../assets/pilares.png");
+
+  background-repeat:no-repeat;
+
+  background-position:center center;
+
+  background-size:80% 110%;
+
+  padding:1;
+
+  border:none;
+
+  background-color:transparent;
+
+  overflow:hidden;
+
+}
+
+
+/*
+=========================================
+REMOVE ELEMENTOS INTERNOS
+=========================================
+*/
+
+.pilares-section h2,
+.pilares-section img{
+
+  display:none;
+}
+.pilares-title{
+
+  position:absolute;
+
+  top:95px;
+
+  left:50%;
+
+  transform:
+    translateX(-50%)
+    scaleX(0.53);
+
+  color:#d4a45c;
+
+  font-family:'Cormorant SC', serif;
+
+  font-size:22px;
+
+  letter-spacing:3px;
+
+  z-index:20;
+
+  pointer-events:none;
+
+  padding:
+    6px
+    26px;
+
+  overflow:visible;
+}
+.pilares-title::before{
+
+  content:"";
+
+  position:absolute;
+
+  z-index:-9;
+
+  width:118%;
+
+  height:100%;
+
+  left:-9%;
+
+  top:-18%;
+
+  background:
+
+    radial-gradient(
+      circle at 12% 45%,
+      rgba(0,0,0,1) 0%,
+      rgba(0,0,0,1) 24%,
+      rgba(0,0,0,.95) 34%,
+      transparent 52%
+    ),
+
+    radial-gradient(
+      circle at 28% 60%,
+      rgba(0,0,0,1) 0%,
+      rgba(0,0,0,1) 28%,
+      rgba(0,0,0,.96) 40%,
+      transparent 58%
+    ),
+
+    radial-gradient(
+      circle at 50% 40%,
+      rgba(0,0,0,1) 0%,
+      rgba(0,0,0,1) 34%,
+      rgba(0,0,0,.96) 48%,
+      transparent 66%
+    ),
+
+    radial-gradient(
+      circle at 70% 58%,
+      rgba(0,0,0,1) 0%,
+      rgba(0,0,0,1) 28%,
+      rgba(0,0,0,.96) 40%,
+      transparent 58%
+    ),
+
+    radial-gradient(
+      circle at 88% 42%,
+      rgba(0,0,0,1) 0%,
+      rgba(0,0,0,1) 24%,
+      rgba(0,0,0,.95) 34%,
+      transparent 52%
+    );
+
+  transform:
+    rotate(-1deg)
+    skewX(-12deg);
+
+  filter:blur(5px);
+
+  opacity:.98;
+}
+/* =========================================
+   HISTORIA
+========================================= */
+
+.history-section{
+
+  width:800px;
+
+  height:420px;
+
+  position:relative;
+
+  top:-219px;
+
+  left:-155px;
+
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+
+  background-image:url("../assets/historia.png");
+
+  background-repeat:no-repeat;
+
+  background-position:center;
+
+  background-size:100% auto;
+
+  overflow:visible;
+
+}
+.history-text{
+
+  width:360px;
+
+  position:relative;
+
+  left:190px;
+
+  top:-5px;
+
+  z-index:5;
+}
+
+.history-text h2{
+
+  color:#d4a45c;
+
+  font-size:24px;
+
+  margin-bottom:10px;
+
+  font-family:'Cormorant SC', serif;
+
+  font-weight:700;
+
+  line-height:1;
+}
+.history-section::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:0;
+
+  background:
+    linear-gradient(
+      to right,
+      rgba(0,0,0,.45),
+      rgba(0,0,0,.08)
+    );
+
+  pointer-events:none;
+}
+
+.history-text p{
+
+  color:#f0d3a0;
+
+  font-size:10px;
+
+  line-height:1.9;
+
+  margin-bottom:5px;
+
+  font-weight:-300px;
+
+  text-shadow:
+    0 2px 6px rgba(0,0,0,.75);
+}
+.history-section::before,
+.history-section::after,
+.history-section img{
+
+  display:none;
+}
+
+/* =========================================
+   TEXTOS EM NEGRITO
+========================================= */
+
+.about-text p,
+.history-text p,
+.guild-sidebar button,
+.guild-hero p,
+.pilares-title{
+
+  font-weight:700;
+}
+.about-section,
+.pilares-section,
+.history-section{
+  backdrop-filter:blur(0.5px);
+}
+/* =========================================
+   PARTÍCULAS DOURADAS
+========================================= */
+
+.particles{
+
+  position:fixed;
+
+  inset:0;
+
+  pointer-events:none;
+
+  z-index:3;
+
+  overflow:hidden;
+}
+
+/*
+=========================================
+CAMADA 1
+=========================================
+*/
+
+.particles::before{
+
+  content:"";
+
+  position:absolute;
+
+  inset:-200px;
+
+  background-image:
+
+    radial-gradient(
+      circle,
+      rgba(255,190,90,.22) 1px,
+      transparent 1px
+    ),
+
+    radial-gradient(
+      circle,
+      rgba(255,160,60,.14) 2px,
+      transparent 2px
+    ),
+
+    radial-gradient(
+      circle,
+      rgba(255,220,140,.10) 1.5px,
+      transparent 1.5px
+    );
+
+  background-size:
+    180px 180px,
+    260px 260px,
+    340px 340px;
+
+  animation:
+    particlesMove 28s linear infinite;
+}
+
+/*
+=========================================
+ANIMAÇÃO
+=========================================
+*/
+
+@keyframes particlesMove{
+
+  from{
+
+    transform:
+      translateY(0px);
+  }
+
+  to{
+
+    transform:
+      translateY(-220px);
+  }
+}

@@ -1,0 +1,486 @@
+.quests-page{
+  width:100%;
+  min-height:100vh;
+
+  position:relative;
+
+  overflow:hidden;
+
+  background-image:url("../assets/hero.jpg");
+
+  background-size:cover;
+
+  background-position:center top;
+
+  background-attachment:fixed;
+}
+
+/* OVERLAY */
+
+.quests-overlay{
+  position:absolute;
+
+  inset:0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0,0,0,.82),
+      rgba(0,0,0,.45),
+      rgba(0,0,0,.88)
+    );
+
+  pointer-events:none;
+}
+
+/* HERO */
+
+.quests-hero{
+  position:relative;
+
+  z-index:5;
+
+  padding-top:120px;
+
+  text-align:center;
+
+  margin-bottom:40px;
+}
+
+.quests-hero h1{
+  font-family:'Cormorant SC', serif;
+
+  font-size:92px;
+
+  font-weight:700;
+
+  letter-spacing:2px;
+
+  line-height:1;
+
+  text-transform:uppercase;
+
+  margin-bottom:10px;
+
+  background:
+    linear-gradient(
+      to bottom,
+      #f7e7c5,
+      #e7c896 18%,
+      #cd9a5d 42%,
+      #9f6a3c 65%,
+      #57341d 100%
+    );
+
+  background-clip:text;
+
+  -webkit-background-clip:text;
+
+  -webkit-text-fill-color:transparent;
+
+  color:#e7c896;
+
+  text-shadow:
+    0 0 12px rgba(255,210,120,.15),
+    0 0 28px rgba(212,160,55,.08);
+}
+
+.quests-hero p{
+  color:#b88a34;
+
+  font-size:13px;
+
+  letter-spacing:6px;
+
+  text-transform:uppercase;
+
+  font-weight:700;
+}
+
+/* BOARD */
+
+.quests-board{
+  width:920px;
+
+  margin:auto;
+
+  position:relative;
+
+  z-index:5;
+
+  padding:
+    30px
+    35px
+    40px;
+
+  background:
+    rgba(0,0,0,.72);
+
+  border:
+    1px solid rgba(180,120,40,.45);
+
+  box-shadow:
+    0 0 40px rgba(0,0,0,.65),
+    inset 0 0 30px rgba(255,170,70,.03);
+}
+
+/* TITLE */
+
+.board-title{
+  text-align:center;
+
+  color:#d4a45c;
+
+  font-family:'Cormorant SC', serif;
+
+  font-size:42px;
+
+  margin-bottom:22px;
+
+  letter-spacing:2px;
+}
+
+/* FILTERS */
+
+.quests-filters{
+  display:flex;
+
+  justify-content:center;
+
+  gap:14px;
+
+  margin-bottom:35px;
+}
+
+.quests-filters button{
+  height:34px;
+
+  padding:
+    0
+    18px;
+
+  background:
+    rgba(20,20,20,.95);
+
+  border:
+    1px solid #6f4a1c;
+
+  color:#d4a45c;
+
+  font-family:'Cinzel', serif;
+
+  font-size:12px;
+
+  font-weight:700;
+
+  cursor:pointer;
+
+  transition:.25s;
+}
+
+.quests-filters button:hover{
+  color:#f1cf85;
+
+  border-color:#d6a63c;
+
+  box-shadow:
+    0 0 12px rgba(255,180,70,.18);
+}
+
+/* GRID */
+
+.quests-grid{
+  display:grid;
+
+  grid-template-columns:
+    1fr
+    1fr;
+
+  gap:28px;
+}
+
+/* CARD */
+
+.quest-card{
+  background:
+    rgba(12,12,12,.96);
+
+  border:
+    1px solid rgba(180,120,40,.42);
+
+  overflow:hidden;
+
+  transition:.28s;
+}
+
+.quest-card:hover{
+  transform:
+    translateY(-4px);
+
+  box-shadow:
+    0 0 24px rgba(255,170,70,.14);
+}
+
+/* VIDEO */
+
+.quest-card iframe{
+  width:100%;
+
+  height:240px;
+
+  border:none;
+
+  display:block;
+}
+
+/* INFO */
+
+.quest-info{
+  padding:18px;
+}
+
+.quest-info h3{
+  color:#d6a35c;
+
+  font-size:22px;
+
+  margin-bottom:12px;
+
+  font-family:'Cormorant SC', serif;
+}
+
+.quest-info p{
+  color:#e7c896;
+
+  font-size:14px;
+
+  line-height:1.7;
+
+  font-weight:700;
+}
+
+
+/* ========================================
+   CARD PREMIUM
+======================================== */
+
+.quest-card{
+  position:relative;
+
+  background:
+  linear-gradient(
+    to bottom,
+    rgba(18,18,18,.88),
+    rgba(5,5,5,.92)
+  );
+  
+  border:
+    1px solid rgba(170,120,50,.45);
+
+  box-shadow:
+    inset 0 0 12px rgba(255,180,70,.03),
+    0 0 12px rgba(0,0,0,.55);
+
+  overflow:hidden;
+}
+
+/* BORDA DOURADA INTERNA */
+
+.quest-card::before{
+  content:"";
+
+  position:absolute;
+
+  inset:8px;
+
+  border:
+    1px solid rgba(190,140,60,.22);
+
+  pointer-events:none;
+}
+
+/* ========================================
+   VIDEO
+======================================== */
+
+.quest-card iframe{
+  width:100%;
+
+  height:230px;
+
+  border:none;
+
+  filter:
+    contrast(1.04)
+    brightness(.92)
+    saturate(.95);
+}
+
+/* ========================================
+   HOVER CINEMÁTICO
+======================================== */
+
+.quest-card:hover{
+  transform:
+    translateY(-5px)
+    scale(1.01);
+
+  border-color:#d6a63c;
+
+  box-shadow:
+    0 0 24px rgba(255,180,70,.12),
+    0 0 50px rgba(0,0,0,.65);
+}
+
+/* ========================================
+   TITULO
+======================================== */
+
+.quest-info h3{
+  color:#d6a35c;
+
+  font-family:'Cormorant SC', serif;
+
+  font-size:28px;
+
+  line-height:1.2;
+
+  margin-bottom:10px;
+
+  text-shadow:
+    0 0 10px rgba(255,180,70,.08);
+}
+
+/* ========================================
+   TEXO
+======================================== */
+
+.quest-info p{
+  color:#e7c896;
+
+  font-size:14px;
+
+  line-height:1.8;
+
+  font-weight:700;
+}
+/* ========================================
+   DIMINUIR ÁREA DO VIDEO
+======================================== */
+
+.quest-card iframe{
+  width:calc(100% - 34px);
+
+  height:220px;
+
+  margin:
+    18px
+    auto
+    0;
+
+  display:block;
+
+  border:
+    1px solid rgba(214,166,60,.28);
+
+  box-shadow:
+    0 0 12px rgba(0,0,0,.45);
+}
+
+/* ========================================
+   AJUSTE DO CARD
+======================================== */
+
+.quest-card{
+  padding-bottom:18px;
+}
+.custom-video{
+  position:relative;
+
+  width:calc(100% - 34px);
+
+  height:220px;
+
+  margin:18px auto 0;
+
+  overflow:hidden;
+
+  border:
+    1px solid rgba(214,166,60,.28);
+
+  background:#000;
+}
+
+.custom-video img{
+  width:100%;
+  height:100%;
+
+  object-fit:cover;
+}
+
+.custom-video iframe{
+  width:100%;
+  height:100%;
+
+  border:none;
+}
+
+.custom-play{
+  position:absolute;
+
+  top:50%;
+  left:50%;
+
+  transform:
+    translate(-50%, -50%);
+
+  width:72px;
+  height:72px;
+
+  border:none;
+
+  border-radius:50%;
+
+  background:
+    rgba(0,0,0,.72);
+
+  color:#f1c76a;
+
+  font-size:28px;
+
+  cursor:pointer;
+
+  backdrop-filter:blur(4px);
+
+  transition:.3s;
+
+  z-index:5;
+}
+
+.custom-play:hover{
+  transform:
+    translate(-50%, -50%)
+    scale(1.08);
+
+  box-shadow:
+    0 0 24px rgba(241,199,106,.28);
+}.custom-video{
+  display:flex;
+
+  align-items:center;
+
+  justify-content:center;
+}
+
+.custom-video iframe{
+  width:100%;
+  height:100%;
+
+  display:block;
+
+  margin:0;
+
+  padding:0;
+
+  border:none;
+}
